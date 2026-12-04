@@ -470,3 +470,17 @@ section{padding-block:clamp(48px,6.5vw,88px)}
 .hero h1 .l2{white-space:nowrap}
 .btn .ico{width:1.05em;height:1.05em}
 .ico--caret{vertical-align:-.1em}
+
+/* ---------- Pinned election statement ---------- */
+@font-face{font-family:"Plex Arabic";src:url("/fonts/ibm-plex-sans-arabic-400.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url("/fonts/ibm-plex-sans-arabic-700.ttf") format("truetype");font-weight:700;font-display:swap}
+.pinned{padding-block:8px 0}
+.pinned__card{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;padding:16px;border-radius:18px;background:linear-gradient(110deg,#04124F,#0B2A9B);color:#fff;text-decoration:none;font-family:"Plex Arabic",var(--sans);box-shadow:0 18px 40px -22px rgba(4,18,79,.7);transition:transform .25s var(--ease),box-shadow .25s}
+.pinned__card:hover{transform:translateY(-3px);box-shadow:0 24px 46px -22px rgba(4,18,79,.85)}
+.pinned__card img{width:92px;height:92px;border-radius:12px;object-fit:cover}
+.pinned__text{display:grid;gap:2px;line-height:1.5}
+.pinned__text small{color:#FFC91F;font-weight:700;font-size:.85rem}
+.pinned__text b{font-size:clamp(1.1rem,2.2vw,1.5rem)}
+.pinned__text span{color:#C8D3F5;font-size:.95rem}
+.pinned__cta{padding:10px 22px;border-radius:999px;background:#FFC91F;color:#04124F;font-weight:700;white-space:nowrap}
+@media(max-width:640px){.pinned__card{grid-template-columns:auto 1fr;gap:14px}.pinned__card img{width:72px;height:72px}.pinned__cta{grid-column:1/-1;text-align:center}}

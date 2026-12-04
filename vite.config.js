@@ -10,6 +10,7 @@ export default {
         thoughts: resolve(__dirname, 'thoughts/index.html'),
         youtube: resolve(__dirname, 'youtube/index.html'),
         consultation: resolve(__dirname, 'consultation/index.html'),
+        vision: resolve(__dirname, 'vision/index.html'),
       },
     },
   },

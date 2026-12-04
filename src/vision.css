@@ -1,0 +1,39 @@
+/* Election statement page (Arabic, right to left) */
+.vision{--v-deep:#04124F;--v-blue:#0B2A9B;--v-gold:#FFC91F;font-family:"Plex Arabic",var(--sans);line-height:1.95}
+.vision h1,.vision h2,.vision h3{font-family:"Plex Arabic",var(--display);letter-spacing:0}
+.vision h2{font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.4;margin-bottom:24px}
+.v-narrow{max-width:820px}
+.v-hero{background:radial-gradient(900px 500px at 15% 10%,rgba(80,120,255,.35),transparent 70%),linear-gradient(160deg,var(--v-deep),var(--v-blue));color:#fff;padding-block:clamp(40px,6vw,80px)}
+.v-hero__in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px 56px;align-items:center}
+.v-tag{display:inline-block;padding:4px 16px;border:1px solid rgba(255,255,255,.3);border-radius:999px;font-size:.9rem}
+.v-over{margin-top:22px;color:var(--v-gold);font-weight:700}
+.vision .v-hero h1{color:#fff;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.4;margin:6px 0 22px}
+.v-hero h1 em{display:block;font-style:normal;color:var(--v-gold)}
+.v-name{font-weight:700;font-size:1.2rem}
+.v-name span{display:block;font-weight:400;font-size:1rem;color:#C8D3F5}
+.v-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.vision .btn{font-family:inherit}
+.v-btn{background:var(--v-gold);color:var(--v-deep)}
+.v-poster{margin:0;transform:rotate(-2deg);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);border:6px solid #fff;max-width:420px;justify-self:center}
+.v-poster img{display:block;width:100%;height:auto}
+.v-intro,.v-axes,.v-build,.v-word{padding-block:clamp(48px,7vw,88px)}
+.v-intro p{margin-bottom:18px;color:var(--text)}
+.v-intro .v-lead{font-size:clamp(1.2rem,2.2vw,1.45rem);color:var(--navy);border-right:5px solid var(--v-gold);padding-right:20px}
+.v-axes{background:var(--ice)}
+.axis-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.axis{position:relative;overflow:hidden;background:#fff;border:1px solid var(--border);border-top:5px solid var(--v-blue);border-radius:16px;padding:26px}
+.axis__n{position:absolute;left:18px;top:2px;font:700 5rem/1.2 var(--display);color:var(--v-blue);opacity:.09}
+.axis__k{color:var(--v-blue);font-weight:700}
+.axis h3{font-size:1.3rem;margin-bottom:10px}
+.axis p+p{margin-top:12px}
+.v-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.v-links a{display:grid;padding:22px;border-radius:16px;text-decoration:none;background:var(--v-deep);color:#fff;transition:transform .25s var(--ease)}
+.v-links a:hover{transform:translateY(-3px)}
+.v-links span{color:var(--v-gold);font:500 .9rem/1.6 var(--mono);text-align:right}
+.v-word{background:linear-gradient(160deg,var(--v-deep),var(--v-blue));color:#E4EAFF}
+.vision .v-word h2{color:var(--v-gold)}
+.v-word p{margin-bottom:18px}
+.v-word .v-quote{font-size:clamp(1.4rem,3vw,2.1rem);font-weight:700;line-height:1.7;color:#fff}
+.v-word .v-close{color:#fff;font-weight:700}
+.v-word .v-sign{margin:28px 0 0;color:var(--v-gold);font-weight:700;font-size:1.3rem;text-align:left}
+@media(max-width:760px){.v-hero__in,.axis-list,.v-links{grid-template-columns:1fr}.v-poster{max-width:320px}}

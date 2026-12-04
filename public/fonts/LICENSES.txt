@@ -1,1 +1,2 @@
 Sora, IBM Plex Sans, IBM Plex Mono: SIL Open Font License 1.1. Self-hosted latin subsets.
+IBM Plex Sans Arabic (400, 700): SIL Open Font License 1.1.
